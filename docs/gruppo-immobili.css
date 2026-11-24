@@ -163,3 +163,9 @@
 /* il riquadro dell'agente si stacca dalla card grigia del prezzo: fondo bianco, bordo tenue, filo verde in alto */
 .sz .im-agente-lato { background: var(--bianco); border: 2px solid var(--tenue); border-top: 4px solid var(--verde); }
 .sz .im-agente-lato .im-cerchio { background: var(--verde); }
+
+/* Scheda immobile mobile/tablet: alza i bottoni flottanti sopra la barra fissa inferiore .im-barra (24/11/2026) */
+@media (max-width: 899px) {
+  .pg.im-con-barra .fl { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+  .pg.im-con-barra .fl-pannello { bottom: calc(130px + env(safe-area-inset-bottom, 0px)); }
+}

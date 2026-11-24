@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Segnaposto agente">
+  <rect width="120" height="120" fill="#efefef"/>
+  <circle cx="60" cy="45" r="20" fill="#364e3a" opacity="0.32"/>
+  <path d="M24 106c0-20 16-32 36-32s36 12 36 32" fill="#364e3a" opacity="0.32"/>
+  <circle cx="60" cy="45" r="19" fill="none" stroke="#1f7a33" stroke-width="2" opacity="0.45"/>
+</svg>

@@ -9,9 +9,9 @@
       "autore": "Autore di prova",
       "categoria": "Vendere",
       "minuti": 5,
-      "foto": "https://img.magnific.com/free-photo/front-view-smiley-female-realtor-empty-house-holding-clipboard_23-2148895447.jpg",
+      "foto": "./img/segnaposto-foto.svg",
       "fotoAlt": "",
-      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"https://img.magnific.com/free-photo/front-view-smiley-female-realtor-empty-house-holding-clipboard_23-2148895447.jpg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
+      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"./img/segnaposto-foto.svg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
     },
     {
       "slug": "i-documenti-da-preparare-prima-di-mettere-in-vendita",
@@ -23,7 +23,7 @@
       "minuti": 6,
       "foto": "https://img.magnific.com/free-photo/overhead-view-human-hand-putting-signature-official-paper-office_23-2148182971.jpg",
       "fotoAlt": "",
-      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"https://img.magnific.com/free-photo/front-view-smiley-female-realtor-empty-house-holding-clipboard_23-2148895447.jpg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
+      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"./img/segnaposto-foto.svg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
     },
     {
       "slug": "perche-alzare-il-prezzo-per-trattare-allunga-i-tempi",
@@ -35,7 +35,7 @@
       "minuti": 4,
       "foto": "https://img.magnific.com/free-photo/real-estate-paper-finance-budgeting-concept_53876-127086.jpg",
       "fotoAlt": "",
-      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"https://img.magnific.com/free-photo/front-view-smiley-female-realtor-empty-house-holding-clipboard_23-2148895447.jpg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
+      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"./img/segnaposto-foto.svg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
     },
     {
       "slug": "prima-casa-le-agevolazioni-fiscali-spiegate-semplici",
@@ -47,7 +47,7 @@
       "minuti": 7,
       "foto": "https://img.magnific.com/free-photo/close-up-house-keys-blueprint-new-home-spiral-notebook-wooden-textured-backdrop_23-2148038646.jpg",
       "fotoAlt": "",
-      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"https://img.magnific.com/free-photo/front-view-smiley-female-realtor-empty-house-holding-clipboard_23-2148895447.jpg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
+      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"./img/segnaposto-foto.svg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
     },
     {
       "slug": "proposta-d-acquisto-e-compromesso-cosa-firmi-e-quando",
@@ -59,7 +59,7 @@
       "minuti": 6,
       "foto": "https://img.magnific.com/free-photo/closeup-contract-table-couple-taking-mortgage-loan_1163-4194.jpg",
       "fotoAlt": "",
-      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"https://img.magnific.com/free-photo/front-view-smiley-female-realtor-empty-house-holding-clipboard_23-2148895447.jpg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
+      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"./img/segnaposto-foto.svg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
     },
     {
       "slug": "il-mutuo-prima-della-casa-perche-chiedere-la-pre-delibera",
@@ -71,7 +71,7 @@
       "minuti": 5,
       "foto": "https://img.magnific.com/free-photo/arranged-approved-mortgage-request-key_23-2147764195.jpg",
       "fotoAlt": "",
-      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"https://img.magnific.com/free-photo/front-view-smiley-female-realtor-empty-house-holding-clipboard_23-2148895447.jpg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
+      "html": "<p>Testo di prova. Qui va il primo paragrafo scritto in WordPress.</p><h2>Intertitolo di prova</h2><p>Testo di prova. Gli intertitoli sono i Titoli H2 dell'editor.</p><figure class=\"wp-block-image\"><img src=\"./img/segnaposto-foto.svg\" alt=\"\"><figcaption>Didascalia di prova</figcaption></figure><h2>Secondo intertitolo di prova</h2><ul><li>Elenco di prova</li><li>Seconda voce</li></ul><p>Testo di prova.</p>"
     }
   ],
   "faq": {
