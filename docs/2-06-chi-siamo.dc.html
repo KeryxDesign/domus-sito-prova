@@ -13,21 +13,124 @@
 </head>
 <body>
 <x-dc>
-
-<helmet><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,700;1,400;1,700&display=swap"><link rel="stylesheet" href="./struttura.css"><link rel="stylesheet" href="./gruppo-agenzia.css"></helmet>
+<helmet><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"><link rel="stylesheet" href="./struttura.css"></helmet>
 
 <div class="pg" data-screen-label="2.6 Chi non siamo">
 <dc-import name="MenuInTesta" hint-size="100%,73px"></dc-import>
 <main>
-<section class="sz b hero" data-blocco="2.6 · 2 3"><div class="wrap st"><div class="apertura"><div class="st"><p class="prova">Testo di prova</p><h1>Un'agenzia di zona, con un metodo per vendere casa</h1><p class="lead">Tre sedi tra la bassa bergamasca e il parmense, gli stessi passi in ognuna: dal primo caffè al rogito sai sempre chi segue la tua casa e cosa sta facendo.</p></div><div class="ph r43"><img src="https://images.unsplash.com/photo-1781622196024-afb1904a3010?w=1600&q=80" alt="Alt F21 · 125"></div></div></div></section>
-<section class="sz g" data-blocco="2.6 · 3 perché tre sedi"><div class="wrap st"><div class="duo affianco"><div class="ph r43 da-foto" aria-hidden="true"><span>Foto · una delle tre sedi · 4:3</span></div><div class="st"><p class="prova">Testo di prova</p><span class="fil" aria-hidden="true"></span><h2>Perché una casa si valuta da vicino</h2><p class="lead">Il prezzo cambia da una via all'altra. Per questo lavoriamo solo dove conosciamo le strade.</p><div class="txt"><p>Le sedi sono a Treviglio e Martinengo, nella bassa bergamasca, e a Collecchio, che segue anche Parma. La prima sede ha aperto nel 0000.</p><p>A volte due condomini che si guardano valgono cifre diverse: conta il piano, conta com'è tenuto il palazzo, conta cosa si è venduto lì intorno. Chi lavora in zona lo sa, e ValuPro+ parte da lì.</p><p>Per questo di ogni casa si occupa un agente della sede più vicina: fa il sopralluogo e ti scrive com'è andata, visita dopo visita.</p></div></div></div></div></section>
-<section class="sz v" data-blocco="2.6 · 4"><div class="wrap st"><div class="invito"><div class="st"><p class="prova">Testo di prova</p><span class="fil" aria-hidden="true"></span><h2>Il piano è arrivare a dieci sedi</h2><p>Una sede nuova apre quando ci sono agenti della zona pronti a lavorare con ValuPro+. Prima le persone, poi l'insegna.</p></div></div></div></section>
-<section class="sz b" data-blocco="2.6 · 5"><div class="wrap st"><p class="prova">Testo di prova</p><span class="fil" aria-hidden="true"></span><h2>Le persone che seguono la tua casa</h2><p>Ognuno lavora in pochi comuni, così chi ti chiama conosce già la tua zona.</p><div class="grid c3"><a class="card ag-persona" href="2-09-agente.dc.html"><span class="ag-iniziali" aria-hidden="true">AP</span><div class="ag-testa"><h3>Agente di prova 1</h3><p>Agente immobiliare</p><p class="small">Sede di Treviglio</p></div><p class="ag-riga">Segue le case di Treviglio e Calvenzano.</p></a><a class="card ag-persona" href="2-09-agente.dc.html"><span class="ag-iniziali" aria-hidden="true">AP</span><div class="ag-testa"><h3>Agente di prova 2</h3><p>Agente immobiliare</p><p class="small">Sede di Martinengo</p></div><p class="ag-riga">Segue le case di Martinengo e Romano di Lombardia.</p></a><a class="card ag-persona" href="2-09-agente.dc.html"><span class="ag-iniziali" aria-hidden="true">AP</span><div class="ag-testa"><h3>Agente di prova 3</h3><p>Agente immobiliare</p><p class="small">Sede di Collecchio</p></div><p class="ag-riga">Segue le case di Collecchio e Noceto.</p></a></div></div></section>
-<section class="sz g" data-blocco="2.6 · 6"><div class="wrap st"><p class="prova">Testo di prova</p><span class="fil" aria-hidden="true"></span><h2>Passa a trovarci in sede</h2><p>Per un appuntamento chiama prima: così trovi l'agente che segue la tua zona.</p><div class="grid ag-sedi"><a class="card foto ag-sede" href="2-08-sede-treviglio.dc.html"><div class="ph r43"><span>Foto · Treviglio, via o piazza · 4:3</span></div><div class="corpo"><h3>Sede di Treviglio</h3><p>Via Roma 12, Treviglio (BG)</p><p>Segue anche Calvenzano e Rivolta d'Adda.</p></div></a><a class="card foto ag-sede" href="2-08-sede-martinengo.dc.html"><div class="ph r43"><span>Foto · Martinengo, via o piazza · 4:3</span></div><div class="corpo"><h3>Sede di Martinengo</h3><p>Via Trieste 37, Martinengo (BG)</p><p>Segue anche Romano di Lombardia.</p></div></a><a class="card foto ag-sede" href="2-08-sede-collecchio.dc.html"><div class="ph r43"><span>Foto · Collecchio, via o piazza · 4:3</span></div><div class="corpo"><h3>Sede di Collecchio</h3><p>Via Sandro Pertini 1/A, Collecchio (PR)</p><p>Segue anche Parma e Noceto.</p></div></a></div></div></section>
-<section class="sz b" data-blocco="2.6 · 7"><div class="wrap st"><div class="invito riga"><div class="st"><p class="prova">Testo di prova</p><p class="lead">Hai una casa da vendere o ne cerchi una da comprare?</p></div><div class="azioni"><a class="btn" href="2-02-vendere-casa.dc.html">Vendo casa</a><a class="btn alt" href="2-03-comprare-casa.dc.html">Cerco casa</a></div></div></div></section></main>
+
+<!-- 01 · HERO EDITORIALE -->
+<section class="sz b" data-fisso="1" data-blocco="2.6 · hero"><div class="wrap"><div class="pb-split">
+  <div class="st">
+    <p class="pb-eyebrow">Chi non siamo</p>
+    <h1>Ciao, sono Beppe Frigerio, il fondatore di Domus Real Estate</h1>
+    <p class="lead">Prima di dirti chi siamo, ti dico chi non siamo</p>
+    <p>Saltiamo tutta la parte in cui un’agenzia spiega quanto è seria e professionale perché tanto lo dicono tutti.</p>
+    <p>In questa pagina trovi cosa non facciamo, e perché, Se ti ritrovi nei nostri valori possiamo lavorare insieme altrimenti non siamo l’agenzia giusta per te.</p>
+  </div>
+  <figure class="pb-foto r43">
+    <div class="pb-foto-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="10" width="40" height="44" rx="4"/><path d="M22 24h20M22 34h16M22 44h12"/></svg></div>
+    <figcaption><strong>Foto reale:</strong> ritratto di Beppe Frigerio, fondatore di Domus Real Estate, in sede (zero volti stock).</figcaption>
+  </figure>
+</div></div></section>
+
+<!-- 02 · NON SIAMO 01 E 02 -->
+<section class="sz av" data-fisso="1" data-blocco="2.6 · non siamo 1-2"><div class="wrap st">
+  <div class="grid c2">
+    <article class="card">
+      <div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">01</span><h2>Non siamo un’agenzia tuttofare</h2></div>
+      <p>Ci occupiamo di case da vendere e da comprare. Il nostro focus NON è su capannoni, terreni agricoli, affitti o attività commerciali.</p>
+      <p>È pigrizia? No, semplicemente preferiamo concentrarci sulle case e farlo davvero bene, non per niente sotto il nostro logo si legge <strong>Specialisti nel vendere case.</strong></p>
+    </article>
+    <article class="card">
+      <div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">02</span><h2>Non siamo maghi delle vendite</h2></div>
+      <p>Hai presente l'agente "con la parlantina" che per prendersi l’incarico venderebbe pure la mamma? Non siamo noi.</p>
+      <p>Se cerchi qualcuno a cui dire "la mia casa è in vendita da un anno, prova tu e vediamo come te la cavi", o "trovami una villa con giardino, ma a prezzo da bilocale", probabilmente siamo l'agenzia sbagliata.</p>
+      <p>Noi non contiamo sulla fortuna né sulle chiacchiere, abbiamo un metodo, il <strong>Metodo CasaVenduta®</strong>, e abbiamo un obiettivo preciso: vendere la tua casa entro 120 giorni.</p>
+      <p><em>Anche se oggi il nostro tempo medio di vendita è di 93.</em></p>
+    </article>
+  </div>
+</div></section>
+
+<!-- 03 · NON SIAMO 03 CON FOTO -->
+<section class="sz b" data-fisso="1" data-blocco="2.6 · non siamo 3"><div class="wrap"><div class="pb-split">
+  <div class="st">
+    <div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">03</span><h2>Non ti diciamo il prezzo che vuoi sentire</h2></div>
+    <p><em>Gonfiare la stima per farti firmare l'incarico è disonesto ma molto facile e infatti lo fanno in molti nostri colleghi.</em></p>
+    <p>Poi però succede che dopo tre mesi senza una visita, lo stesso agente ti chiede di abbassare e alla fine svendi casa insieme a tutti i sacrifici che hai fatto.</p>
+    <p>Noi il prezzo lo ricaviamo dai dati, con il report <strong>ValuPro+</strong>: la tua casa viene messa a confronto con quelle in vendita e con quelle vendute nella tua zona e a questo aggiungiamo punti deboli e punti di forza per capire come valorizzarla.</p>
+    <p><mark class="pb-mark">Ne esce il prezzo più alto e realistico che il mercato può darti, che non sempre coincide con quello che speri ma è quello che ti fa vendere bene e in fretta.</mark></p>
+  </div>
+  <figure class="pb-foto r43">
+    <div class="pb-foto-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 48V16h40v32H12z"/><path d="M20 38l8-10 8 6 8-12"/></svg></div>
+    <figcaption><strong>Foto reale:</strong> tavolo di lavoro con report ValuPro+ e analisi comparativa di zona.</figcaption>
+  </figure>
+</div></div></section>
+
+<!-- 04 · NON SIAMO 04 E 05 CON FOTO -->
+<section class="sz av" data-fisso="1" data-blocco="2.6 · non siamo 4-5"><div class="wrap st">
+  <article class="card">
+    <div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">04</span><h2>Non prendiamo tutte le case “e poi vediamo”</h2></div>
+    <p>Prima di accettare un incarico guardiamo la casa da tutti i lati: metratura, zona, documenti e quanto è vendibile ad oggi. Se i conti tornano per te e per noi, ti proponiamo di lavorare insieme, se non tornano, te lo diciamo con la massima trasparenza.</p>
+    <p><em><strong>E tuteliamo sia il proprietario che l’acquirente.</strong></em></p>
+    <p>Prima di mettere in vendita controlliamo visure catastali, urbanistiche e ipotecarie, se c'è qualcosa da sistemare lo scopriamo noi, non il notaio a una settimana dal rogito.</p>
+  </article>
+  <div class="pb-split inv">
+    <figure class="pb-foto r43">
+      <div class="pb-foto-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="14" width="44" height="36" rx="4"/><path d="M18 26h28M18 34h20M18 42h14"/></svg></div>
+      <figcaption><strong>Foto reale:</strong> agente Domus e back office insieme in sede mentre preparano le pratiche del rogito.</figcaption>
+    </figure>
+    <div class="st">
+      <div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">05</span><h2>Non ti passiamo da un agente all’altro</h2></div>
+      <p>Niente giostrina di agenti sempre nuovi, che ogni volta ti chiedono di raccontare tutto da capo.</p>
+      <p>L'agente che viene a fare il sopralluogo è la persona che ti segue fino al rogito.</p>
+      <p>Preliminare e atto invece li prepara il nostro back office, così l'agente può stare sul campo con te e consigliarti al meglio</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 05 · MA ALLORA, CHI SIAMO? (FASCIA MANIFESTO SCURA + BIVIO) -->
+<section class="sz bo" data-fisso="1" data-blocco="2.6 · chi siamo"><div class="wrap st">
+  <h2>Ma allora, chi siamo?</h2>
+  <p class="lead">Siamo <strong>Domus Real Estate</strong>, Specialisti nel Vendere Case.</p>
+  <ul class="pb-manifest-kpi">
+    <li><svg class="pb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><div><strong>4,9 su 5 su Google</strong><span>oltre 72 recensioni</span></div></li>
+    <li><svg class="pb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><div><strong>oltre 92 case vendute</strong><span>negli ultimi 2 anni</span></div></li>
+    <li><svg class="pb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><strong>93 giorni</strong><span>il tempo medio di vendita</span></div></li>
+    <li><svg class="pb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>3 sedi</strong><span>Treviglio, Martinengo, Collecchio</span></div></li>
+  </ul>
+  <div class="pb-bivio">
+    <div class="pb-bivio-card pri">
+      <h3>Se vendi parti dal prezzo giusto</h3>
+      <div class="azioni"><a class="btn" href="2-02-vendere-casa.dc.html">Scopri come vendiamo casa</a></div>
+    </div>
+    <div class="pb-bivio-card">
+      <h3>Se compri parti da cosa cerchi</h3>
+      <div class="azioni"><a class="btn alt" href="2-03-comprare-casa.dc.html">Scopri come compriamo casa</a></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 06 · CHI C'È DIETRO DOMUS REAL ESTATE? -->
+<section class="sz av" data-fisso="1" data-blocco="2.6 · fondatore"><div class="wrap"><div class="pb-split inv">
+  <figure class="pb-foto r43">
+    <div class="pb-foto-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30L32 12l22 18v22H10V30z"/><path d="M26 52V36h12v16"/></svg></div>
+    <figcaption><strong>Foto reale:</strong> Beppe Frigerio al lavoro in agenzia o in visita sul territorio tra Bergamo e Parma.</figcaption>
+  </figure>
+  <div class="st">
+    <h2>Chi c’è dietro Domus Real Estate?</h2>
+    <p>Ci sono io, Giuseppe Frigerio, per tutti Beppe, e sono il fondatore di Domus.</p>
+    <p>Classe 1980, bergamasco, faccio l'agente immobiliare dal 2000: ho cominciato in un gruppo di agenzie e ha fatto la gavetta sulla strada, casa per casa.</p>
+    <p>Negli anni ha visto da vicino il modo "vecchio" di fare agenzia: stime a occhio, annunci messi online sperando che qualcuno chiami, vendite che si trascinano per mesi.</p>
+    <p>Ho deciso di costruire qualcosa di diverso. Dal 2014 sperimento con il mio staff nuovi modi per vendere casa.</p>
+    <p>Così nascono <strong>CasaVenduta®</strong> e <strong>TiTrovoCasa</strong>, per accorciare i tempi di chi vende e aiutare anche chi compra.</p>
+    <div class="azioni"><a class="btn" href="2-14-metodo.dc.html">Scopri il Metodo CasaVenduta®</a><a class="btn alt" href="2-11-contatti.dc.html">Parla con noi</a></div>
+  </div>
+</div></div></section>
+
+</main>
 <dc-import name="Piede" hint-size="100%,640px"></dc-import>
 </div>
-
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {

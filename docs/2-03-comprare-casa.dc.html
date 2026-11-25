@@ -13,18 +13,155 @@
 </head>
 <body>
 <x-dc>
-<helmet><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,700;1,400;1,700&display=swap"><link rel="stylesheet" href="./struttura.css"><link rel="stylesheet" href="./gruppo-immobili.css"></helmet>
-<div class="pg" data-screen-label="2.3 Comprare casa" data-testo="TESTO DI PROVA">
+<helmet><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"><link rel="stylesheet" href="./struttura.css"><link rel="stylesheet" href="./gruppo-immobili.css"></helmet>
+
+<div class="pg" data-screen-label="2.3 Comprare casa">
 <dc-import name="MenuInTesta" hint-size="100%,73px"></dc-import>
-<main><section class="sz g hero" data-blocco="2.3 · 2 3"><div class="wrap st"><h1>Cerchi casa in provincia di Bergamo o Parma?</h1><p class="lead">Le nostre case hanno il bollino Immobile Garantito: significa che non hanno problemi catastali o urbanistici, abbiamo controllato ogni documento per te.</p><p>Dove cerchi casa?</p>
-<form class="cerca im-cerca1" role="search" action="2-04-immobili-in-vendita.dc.html" method="get">
-<label class="campo"><span class="campo-et">Comune</span><select name="comune"><option value="">Comune</option></select></label>
-<button class="btn" type="submit">Voglio vedere le case</button>
-</form></div></section>
-<section class="sz b" data-blocco="2.3 · 4"><div class="wrap st"><ol class="passi p3 al-centro"><li><span class="num" aria-hidden="true">1</span><h2 class="h3">Sentiamoci al telefono</h2><p>Se trovi quello che cerchi e fissi un appuntamento ti chiamiamo per sapere le tue disponibilità e tempistiche di acquisto così da rispettare le tue esigenze.</p></li><li><span class="num" aria-hidden="true">2</span><h2 class="h3">Vieni a vedere la casa</h2><p>Ti accompagna l’agente che segue la vendita e ti lascia tutto il materiale cartaceo utile a valutare la casa.</p></li><li><span class="num" aria-hidden="true">3</span><h2 class="h3">La casa ti piace? Ti aiutiamo noi in tutto</h2><p>Dalla proposta fino al rogito ti aiutiamo noi a gestire caparra, mutuo e notaio e tu puoi vivere questo grande evento più tranquillo.</p></li></ol></div></section>
-<dc-import name="FasciaTestimonianze" fondo="g" hint-size="100%,600px"></dc-import>
-<section class="sz b" data-blocco="2.3 · 6"><div class="wrap st"><div class="invito riga"><div class="st"><span class="fil" aria-hidden="true"></span><h2>Non trovi quello che cercavi?</h2><p>Con il servizio TiTrovoCasa un nostro agente cerca casa per te valutando tra quelle di altre agenzie, con volantini nella zona che ti interessa, chiamando direttamente chi vende. Attenzione: ogni agente segue al massimo 3 clienti alla volta. Ci serve sapere che vuoi comprare nei prossimi 4 mesi e che hai mutuo preapprovato e disponibilità di caparra.</p></div><div class="azioni"><a class="btn" href="2-11-contatti.dc.html">Sì, cercate casa per me</a></div></div></div></section>
-<section class="sz g" data-blocco="2.3 · 7"><div class="wrap st"><div class="invito riga"><div class="st"><span class="fil" aria-hidden="true"></span><h2>Se non hai trovato la casa che cercavi scrivici lo stesso, ecco cosa ottieni</h2><p>Saprai prima degli altri quando arriva una casa giusta per te. Se ci dici cosa cerchi, zona e budget, ti inseriamo nel nostro database di acquirenti qualificati. Quando entra una casa in linea con le tue richieste sarai tra i primi a saperlo, a volte prima ancora che la casa finisca sui portali.</p><h2 class="h3">Devi vendere prima di comprare casa?</h2><p>Possiamo aiutarti noi seguendo vendita e acquisto in un unico progetto così da allineare i tempi alla perfezione.</p></div></div></div></section></main>
+<main>
+
+<!-- 01 · HERO FOTOGRAFICA + RICERCA COMUNI ONOFFICE -->
+<section class="sz b" data-fisso="1" data-blocco="2.3 · hero"><div class="wrap st"><div class="pb-split">
+  <div class="st">
+    <span class="pb-bollino">Bollino Immobile Garantito</span>
+    <h1>Cerchi casa in provincia di Bergamo o Parma?</h1>
+    <p class="lead">Trova la casa che ti piace senza il timore di scoprire solo dopo qualcosa che non va</p>
+    <p>Ti innamori di una casa, fai la proposta e poi salta fuori un abuso edilizio, una difformità catastale, un documento che manca.</p>
+    <p><em><strong>È la paura più grande di chi cerca casa.</strong></em></p>
+    <p>Per questo le nostre case hanno il bollino <strong>Immobile Garantito</strong>: prima di metterle in vendita controlliamo noi i documenti, le visure catastali, urbanistiche e ipotecarie. Se c'è qualcosa da sistemare, lo sistemiamo oppure te lo diciamo prima della proposta, con i tempi per risolverlo entro il preliminare.</p>
+    <p><em><strong>Così lo sai prima di innamorarti, e dal notaio non ci sono sorprese.</strong></em></p>
+    <div class="azioni">
+      <a class="btn" href="#titrovocasa">Richiedi TiTrovoCasa</a>
+      <a class="btn alt" href="2-04-immobili-in-vendita.dc.html">Vedi gli immobili in vendita</a>
+    </div>
+  </div>
+  <figure class="pb-foto r43">
+    <div class="pb-foto-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30L32 12l22 18v22H10V30z"/><circle cx="32" cy="36" r="5"/></svg></div>
+    <figcaption><strong>Foto reale:</strong> interno luminoso di casa pronta da vivere o consegna chiavi (zero volti stock).</figcaption>
+  </figure>
+</div>
+<form class="cerca" role="search" action="2-04-immobili-in-vendita.dc.html" method="get" aria-label="Cerca immobili per comune">
+  <label class="campo"><span>Dove cerchi casa?</span><select name="comune"><option value="">Comune</option></select></label>
+  <button class="btn" type="submit">Voglio vedere le case</button>
+</form>
+</div></section>
+
+<!-- 02 · I 4 PASSI -->
+<section class="sz sa" data-fisso="1" data-blocco="2.3 · 4 passi"><div class="wrap st">
+  <h2>Come funziona, passo dopo passo</h2>
+  <ol class="pb-steps">
+    <li><div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">01</span><h3>Ci sentiamo al telefono prima della visita</h3></div><p>Ti sentiamo al telefono per capire cosa cerchi: zona, budget, tempi, se hai già parlato con la banca o meno. <em><strong>Così non perdi il sabato per una casa che non fa per te.</strong></em></p></li>
+    <li><div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">02</span><h3>Visita casa con l’agente che segue l’incarico</h3></div><p><em><strong>L’agente conosce l'immobile e i suoi documenti.</strong></em> Prezzo, caparra, mutuo e altre considerazioni le affrontiamo insieme, seduti con calma, già dopo la visita.</p></li>
+    <li><div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">03</span><h3>Se la casa ti piace procediamo con la proposta</h3></div><p>Ti aiutiamo noi a valutare come formulare la proposta in modo da garantirti le massime tutele. <em><strong>Lavoriamo per stare anche al fianco dell’acquirente.</strong></em></p></li>
+    <li><div class="pb-step-head"><span class="pb-step-num" aria-hidden="true">04</span><h3>Dalla proposta al rogito, sempre con te</h3></div><p><strong>Preliminare e atto li prepara il nostro back office.</strong> Se hai dubbi o domande ti spiega cosa stai firmando e segue ogni pratica fino alla firma dal notaio.</p></li>
+  </ol>
+</div></section>
+
+<!-- 03 · LE 3 SITUAZIONI -->
+<section class="sz av" data-fisso="1" data-blocco="2.3 · situazioni"><div class="wrap st">
+  <h2>Se stai cercando casa, forse ti ritrovi in una di queste situazioni…</h2>
+  <div class="grid c3">
+    <div class="card"><h3>Passi le serate sui portali a cercare casa</h3><p>Salvi annunci, confronti prezzi, scrivi a chi vende. Poi il sabato vai a vedere una casa che dal vivo non somiglia neanche lontanamente alle foto e man mano ti scoraggi. I nostri annunci vantano foto professionali che rendono davvero giustizia alla casa facendola apparire per com’è davvero.</p></div>
+    <div class="card"><h3>Non sai se la banca ti darà quello che ti serve</h3><p>Hai paura di innamorarti di una cosa e scoprire dopo di non potertela permettere. In questo possiamo darti una mano noi a capire dove andare o a chi affidarti perché abbiamo una rete di professionisti disposti ad aiutarti a fare due conti realistici.</p></div>
+    <div class="card"><h3>Prima devi vendere la tua casa</h3><p>Non vuoi comprare troppo presto, senza aver venduto, né vendere troppo tardi e perdere la casa nuova. Sono situazioni molto delicate che noi trattiamo come un unico processo: in questo modo allineiamo i tempi di vendita con quelli dell’acquisto e tu rimani sereno e tranquillo.</p></div>
+  </div>
+</div></section>
+
+<!-- 04 · TITROVOCASA + MODULO -->
+<section class="sz b" id="titrovocasa" data-fisso="1" data-blocco="2.3 · titrovocasa"><div class="wrap"><div class="pb-split">
+  <div class="st">
+    <p class="pb-eyebrow">Servizio TiTrovoCasa · max 3 clienti per agente</p>
+    <h2>Non trovi la casa perfetta tra le nostre proposte? La cerchiamo noi per te</h2>
+    <p>Con il servizio <strong>TiTrovoCasa</strong> un nostro agente cerca casa per te anche fuori dal nostro attuale elenco di proposte: cerchiamo tra quelle delle altre agenzie, con volantini nella zona che ti interessa oppure chiamando direttamente chi vende.</p>
+    <p>Tu non devi più passare le sere sui portali.</p>
+    <p><strong>Ogni agente segue al massimo 3 clienti alla volta per il servizio TiTrovoCasa, per questo ti chiediamo due cose:</strong></p>
+    <ul class="lista">
+      <li>devi essere disposto a comprare nei prossimi 4 mesi;</li>
+      <li>hai la predelibera del mutuo e disponibilità con la caparra.</li>
+    </ul>
+    <p>Se ti ritrovi in questa descrizione possiamo aiutarti noi, contattaci per una telefonata gratuita e senza impegno.</p>
+    <figure class="pb-foto r1610">
+      <div class="pb-foto-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="28" r="14"/><path d="M39 39l13 13"/></svg></div>
+      <figcaption><strong>Foto reale:</strong> agente Domus che seleziona immobili sulla mappa della zona.</figcaption>
+    </figure>
+  </div>
+  <form class="modulo" action="2-18-grazie-contatto.dc.html" method="get">
+    <h3>Richiedi TiTrovoCasa</h3>
+    <div class="campi">
+      <label class="campo largo"><span>Nome e cognome</span><input type="text" name="nome" required placeholder="Es. Marco Bianchi"></label>
+      <label class="campo"><span>Telefono o WhatsApp</span><input type="tel" name="telefono" required placeholder="351 000 0000"></label>
+      <label class="campo"><span>Email</span><input type="email" name="email" placeholder="nome@esempio.it"></label>
+      <label class="campo"><span>Zona cercata</span><input type="text" name="zona" required placeholder="Es. Treviglio e dintorni"></label>
+      <label class="campo"><span>Budget indicativo</span><input type="text" name="budget" placeholder="Es. 200.000 euro"></label>
+    </div>
+    <label class="pb-check"><input type="checkbox" required><span>Compro nei prossimi 4 mesi e ho la predelibera del mutuo</span></label>
+    <label class="pb-check"><input type="checkbox" required><span>Ho letto l'<a href="2-19-privacy-e-cookie.dc.html">informativa privacy</a></span></label>
+    <button class="btn" type="submit">Richiedi la telefonata gratuita</button>
+  </form>
+</div></div></section>
+
+<!-- 05 · RECENSIONI COMPRATORI (compatibile con sync/genera.mjs) -->
+<dc-import name="FasciaTestimonianze" fondo="av" hint-size="100%,600px"></dc-import>
+
+<!-- 06 · DATABASE ACQUIRENTI -->
+<section class="sz b" id="database" data-fisso="1" data-blocco="2.3 · database"><div class="wrap"><div class="pb-split">
+  <div class="st">
+    <h2>Non sei ancora pronto a comprare? Entra nel nostro database per ottenere diversi vantaggi</h2>
+    <p>Se non hai ancora una predelibera per il mutuo o stai solo iniziando a guardarti intorno, dicci cosa cerchi come la zona o il budget anche indicativo.</p>
+    <p><strong>Ti inseriamo nel nostro database.</strong></p>
+    <p>Quando entra una casa in linea con quello che cerchi sei tra i primi a saperlo, a volte prima ancora che finisca sui portali.</p>
+    <p>I tuoi dati servono solo a proporti case davvero adatte a te, non li condividiamo con nessun altro.</p>
+  </div>
+  <form class="modulo" action="2-18-grazie-contatto.dc.html" method="get">
+    <h3>Database acquirenti</h3>
+    <div class="campi">
+      <label class="campo largo"><span>Nome</span><input type="text" name="nome" required placeholder="Es. Laura"></label>
+      <label class="campo"><span>Telefono o email</span><input type="text" name="contatto" required placeholder="351 000 0000"></label>
+      <label class="campo"><span>Zona e budget indicativo</span><input type="text" name="zona" placeholder="Es. Collecchio, 180.000 euro"></label>
+    </div>
+    <label class="pb-check"><input type="checkbox" required><span>Ho letto l'<a href="2-19-privacy-e-cookie.dc.html">informativa privacy</a></span></label>
+    <button class="btn" type="submit">Entra nel database</button>
+  </form>
+</div></div></section>
+
+<!-- 07 · DEVI PRIMA VENDERE CASA? -->
+<section class="sz sa" data-fisso="1" data-blocco="2.3 · vendere prima"><div class="wrap"><div class="pb-split">
+  <div class="st">
+    <h2>Devi prima vendere casa?</h2>
+    <p>Seguiamo vendita e acquisto come un unico progetto, così i tempi delle due operazioni si incastrano.</p>
+    <p>Non vendi troppo tardi con il rischio di perdere casa nuova, e non compri troppo presto senza aver venduto la tua.</p>
+    <div class="azioni"><a class="btn" href="2-02-vendere-casa.dc.html">Scopri come vendiamo casa</a></div>
+  </div>
+  <figure class="pb-foto r43">
+    <div class="pb-foto-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 28l12-10 12 10v16H12V28z"/><path d="M28 36l12-10 12 10v16H28V36z"/></svg></div>
+    <figcaption><strong>Foto reale:</strong> passaggio casa vecchia → casa nuova, chiavi e planimetria affiancate.</figcaption>
+  </figure>
+</div></div></section>
+
+<!-- 08 · 5 FAQ -->
+<section class="sz av" id="faq" data-fisso="1" data-blocco="2.3 · faq"><div class="wrap st">
+  <h2>Le domande che ci fanno più spesso</h2>
+  <div>
+    <details class="acc" open><summary>Perché mi fate tante domande prima di una visita?</summary><div><p>Nessuno ha voglia di visitare una casa, innamorarsene e scoprire solo dopo di non potersela permettere. Sapere prima budget, tempi e a che punto sei con la banca ti evita brutte sorprese e ti mette un passo avanti rispetto a chi arriva alla trattativa senza saperlo.</p></div></details>
+    <details class="acc"><summary>Quanto costa il servizio TiTrovoCasa?</summary><div><p>È gratuito ma i posti sono limitati a 3 al mese.</p></div></details>
+    <details class="acc"><summary>Devo avere già la predelibera per il mutuo per rivolgermi a voi?</summary><div><p>Per il servizio TiTrovoCasa sì: servono predelibera per il mutuo, disponibilità a lasciare un’eventuale caparra e la volontà di comprare nei prossimi 4 mesi. Se non sei ancora pronto, entra nel database: ti avvisiamo quando arriva una casa in linea con le tue richieste.</p></div></details>
+    <details class="acc"><summary>Cosa succede dopo che ho fatto la proposta?</summary><div><p>Preliminare e atto li prepara il nostro back office, che segue ogni pratica fino alla firma dal notaio. I documenti della casa sono stati già controllati prima di metterla in vendita.</p></div></details>
+    <details class="acc"><summary>Dove lavorate?</summary><div><p>Abbiamo uffici in provincia di Bergamo e Parma.</p></div></details>
+  </div>
+</div></section>
+
+<!-- 09 · CHIUSURA + CONTATTI -->
+<section class="sz no" data-fisso="1" data-blocco="2.3 · chiusura"><div class="wrap st">
+  <h2>Pronto a trovare la casa perfetta per te?</h2>
+  <p class="lead">Puoi continuare a passare le sere sui portali, oppure cercare la casa perfetta tra quelle che abbiamo disponibili.</p>
+  <p>Se nessuna tra queste va bene sentiamoci, possiamo aiutarti a trovare la soluzione che cerchi con il servizio <strong>TiTrovoCasa</strong>.</p>
+  <div class="azioni"><a class="btn" href="#titrovocasa">Richiedi TiTrovoCasa</a><a class="btn alt" href="2-04-immobili-in-vendita.dc.html">Vedi gli immobili in vendita</a></div>
+  <div class="pb-contatti-bar">
+    <span>Preferisci parlarne a voce? Chiamaci o scrivici su WhatsApp al <strong><a href="tel:+393517062449">351 706 2449</a></strong></span>
+    <span>Treviglio, Via Roma 12 · Martinengo, Via Trieste 37 · Collecchio, Via Sandro Pertini 1/A</span>
+  </div>
+</div></section>
+
+</main>
 <dc-import name="Piede" hint-size="100%,640px"></dc-import>
 </div>
 </x-dc>

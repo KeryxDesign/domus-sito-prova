@@ -13,6 +13,7 @@
       .filter(s => !s.parentElement.closest('section.sz') && s.getClientRects().length);
     let prima = null;
     sezioni.forEach((s, i) => {
+      if (s.dataset.fisso) { prima = s.dataset.fondo || 'fisso'; return; }
       if (!s.dataset.fondo) s.dataset.fondo = FONDI.find(f => s.classList.contains(f)) || (s.classList.contains('vs') ? 'vs' : 'b');
       let f = s.dataset.fondo;
       // la fascia verde stretta (trustbar) resta com'è

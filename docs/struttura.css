@@ -10,7 +10,15 @@
   --ink: #0f2412;     /* verde-nero, stessa tinta del verde (129°), mai nero puro. Tutto il testo, contorno del focus, filetto sul verde: 16,4:1 sul bianco, 14,3:1 su #efefef, 6,7:1 sul verde */
   --ink-2: #364e3a;   /* testo secondario, tinto come --ink: 9,1:1 sul bianco, 7,9:1 su #efefef. Mai sul verde (3,7:1) */
   --grigio: #5c5c61;  /* dal sito attuale. Solo segni: bordi dei campi, divisori */
-  --tenue: #efefef;   /* dal sito attuale, fondo del piede. Fondo alterno delle sezioni */
+  --tenue: #f7f4ee;   /* DS Prova B: avorio caldo (Havenly) al posto del grigio freddo */
+  --avorio: #f7f4ee;
+  --salvia: #eef4ef;
+  --bosco: #144d22;
+  --oro: #c88a1e;
+  --oro-scuro: #9a6512;
+  --stella: #d4942a;
+  --mark: rgba(255, 236, 148, 0.48);
+  --wa: #25d366;
   --bianco: #ffffff;
   --font: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
   /* una sola scala di spazi: 8 16 24 40 64 */
@@ -802,3 +810,151 @@ a:hover { text-decoration-color: var(--ink); }
   .fl-wa { right: 12px; }
   .fl-pannello { left: 12px; bottom: 64px; }
 }
+
+
+/* ==========================================================================
+   DS PROVA B — Domus Real Estate (approvato 2026-11-25)
+   CTA Rosso Domus #C0392B · Verde Domus #1F7A33/#144D22/#0F2412
+   Superfici: Bianco #FFFFFF · Avorio #F7F4EE · Salvia #EEF4EF
+   Icone/Stelle/Badge uniformi Oro-Ambra #C88A1E / #D4942A / #FFEC94
+   ========================================================================== */
+
+/* Superfici aggiuntive DS Prova B */
+.sz.av { background: var(--avorio); }
+.sz.sa { background: var(--salvia); }
+.sz.bo { background: var(--bosco); color: var(--bianco); }
+.sz.no { background: var(--ink); color: var(--bianco); }
+.sz.bo .small, .sz.no .small { color: rgba(255, 255, 255, 0.84); }
+.sz.bo a:not(.btn), .sz.no a:not(.btn) { color: var(--bianco); text-decoration-color: var(--giallo); }
+
+/* CTA primari Rosso Domus + secondari verdi + stacco su fasce scure */
+.btn { background: var(--rosso); border-color: var(--rosso); color: var(--bianco); border-radius: 8px; transition: background-color .18s ease, border-color .18s ease, transform .15s ease, box-shadow .18s ease; }
+.btn:hover { background: var(--rosso-scuro); border-color: var(--rosso-scuro); color: var(--bianco); }
+.btn.alt { background: var(--bianco); border-color: var(--verde); color: var(--bosco); }
+.btn.alt:hover { background: var(--salvia); border-color: var(--bosco); color: var(--ink); }
+.sz.bo .btn, .sz.no .btn, .sz.v .btn { background: var(--rosso); border: 2px solid rgba(255, 255, 255, 0.24); color: var(--bianco); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22); }
+.sz.bo .btn:hover, .sz.no .btn:hover, .sz.v .btn:hover { background: var(--rosso-scuro); border-color: rgba(255, 255, 255, 0.42); color: var(--bianco); }
+.sz.bo .btn.alt, .sz.no .btn.alt { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.55); color: var(--bianco); box-shadow: none; }
+.sz.bo .btn.alt:hover, .sz.no .btn.alt:hover { background: var(--bianco); border-color: var(--bianco); color: var(--ink); }
+
+/* Icone, stelle, badge, FAQ e WhatsApp uniformati (DS Prova B) */
+.stelle { color: var(--stella); letter-spacing: 2px; font-size: 20px; line-height: 1; }
+.sz.bo .stelle, .sz.no .stelle { color: var(--giallo); }
+.num { background: var(--salvia); color: var(--oro-scuro); border: 1.5px solid rgba(200, 138, 30, 0.35); }
+.acc { border-top-color: rgba(15, 36, 18, 0.14); }
+.acc:last-child { border-bottom-color: rgba(15, 36, 18, 0.14); }
+.acc > summary::after { background: var(--oro-scuro); color: var(--bianco); }
+.lista > li::before { background: var(--oro); border-radius: 4px; width: 12px; height: 12px; top: 10px; }
+[data-ico]::before { background: var(--oro); }
+.sd-lista svg { color: var(--oro); }
+.fl-wa { background: var(--wa); color: var(--bianco); }
+.fl-wa:hover { background: #1ebe5b; }
+.pd-riga svg { color: var(--giallo); }
+
+/* Card morbide stile Havenly / livest (anche per 2-04 e 2-05 immobili onOffice) */
+.card, .passi > li, .modulo, .cerca { border-radius: 12px; box-shadow: 0 1px 3px rgba(15, 36, 18, 0.06), 0 8px 22px rgba(15, 36, 18, 0.06); border: 1px solid rgba(15, 36, 18, 0.08); }
+.sz.b .card, .sz.b .passi > li, .sz.b .modulo, .sz.b .cerca { background: var(--avorio); }
+.sz.av .card, .sz.av .passi > li, .sz.av .modulo, .sz.av .cerca,
+.sz.sa .card, .sz.sa .passi > li, .sz.sa .modulo, .sz.sa .cerca,
+.sz.g .card, .sz.g .passi > li, .sz.g .modulo, .sz.g .cerca { background: var(--bianco); }
+.caso { border-top: 4px solid var(--oro); }
+.card.foto > .ph { border-width: 0 0 3px 0; border-color: var(--oro); }
+.campo input, .campo select, .campo textarea { border-radius: 8px; border: 1.5px solid rgba(15, 36, 18, 0.24); }
+.campo input:focus, .campo select:focus, .campo textarea:focus { border-color: var(--verde); outline: 3px solid rgba(31, 122, 51, 0.22); }
+
+/* Cosmetics tipografici DRD */
+.pb-mark { background: var(--mark); color: var(--ink); padding: 1px 5px; border-radius: 4px; font-weight: 600; }
+.pb-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--oro-scuro); }
+.sz.bo .pb-eyebrow, .sz.no .pb-eyebrow { color: var(--giallo); }
+.pb-ico { width: 22px; height: 22px; flex: 0 0 auto; color: var(--oro); }
+.sz.bo .pb-ico, .sz.no .pb-ico { color: var(--giallo); }
+
+/* Layout Hero 55/45 e Split editoriali */
+.pb-split { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4); align-items: center; }
+@media (min-width: 900px) {
+  .pb-split { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr); gap: var(--s5); }
+  .pb-split.inv { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr); }
+}
+
+/* Segnaposto fotografico editoriale con didascalia (zero volti stock) */
+.pb-foto { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: var(--s2); min-height: 240px; padding: var(--s3); border-radius: 12px; background: linear-gradient(145deg, #eef4ef 0%, #f7f4ee 100%); border: 1.5px dashed rgba(20, 77, 34, 0.28); overflow: hidden; }
+.pb-foto.r43 { aspect-ratio: 4 / 3; min-height: 0; }
+.pb-foto.r1610 { aspect-ratio: 16 / 10; min-height: 0; }
+.pb-foto-art { display: flex; align-items: center; justify-content: center; flex: 1 1 auto; color: rgba(20, 77, 34, 0.35); }
+.pb-foto-art svg { width: 72px; height: 72px; }
+.pb-foto figcaption { font-size: 15px; line-height: 22px; color: var(--ink-2); background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(15, 36, 18, 0.1); border-radius: 8px; padding: 8px 12px; }
+.pb-foto figcaption strong { color: var(--bosco); }
+.sz.bo .pb-foto, .sz.no .pb-foto { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 236, 148, 0.35); }
+.sz.bo .pb-foto-art, .sz.no .pb-foto-art { color: rgba(255, 236, 148, 0.55); }
+.sz.bo .pb-foto figcaption, .sz.no .pb-foto figcaption { background: rgba(15, 36, 18, 0.72); border-color: rgba(255, 236, 148, 0.25); color: rgba(255, 255, 255, 0.9); }
+.sz.bo .pb-foto figcaption strong, .sz.no .pb-foto figcaption strong { color: var(--giallo); }
+
+/* Trustbar Home (4 colonne su salvia) */
+.pb-trust { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s3); margin: 0; padding: 0; }
+@media (min-width: 600px) { .pb-trust { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .pb-trust { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pb-trust li { display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px; background: var(--bianco); border-radius: 10px; border: 1px solid rgba(15, 36, 18, 0.08); }
+.pb-trust strong { display: block; font-size: 20px; line-height: 25px; color: var(--ink); }
+.pb-trust span { display: block; font-size: 15px; line-height: 21px; color: var(--ink-2); }
+
+/* Scheda compatta 4 dati nell'Hero di Vendere casa (no stampino) */
+.pb-kpi-box { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: var(--s2); padding: 14px; background: var(--avorio); border: 1px solid rgba(15, 36, 18, 0.1); border-radius: 12px; }
+.pb-kpi-item { display: flex; align-items: flex-start; gap: 8px; }
+.pb-kpi-item strong { display: block; font-size: 16px; line-height: 20px; color: var(--ink); }
+.pb-kpi-item span { display: block; font-size: 14px; line-height: 18px; color: var(--ink-2); }
+
+/* Badge risultati & Bollino */
+.pb-badge { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: var(--giallo); color: var(--ink); font-size: 14px; line-height: 20px; font-weight: 700; }
+.pb-bollino { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: var(--salvia); border: 1.5px solid rgba(200, 138, 30, 0.45); color: var(--bosco); font-size: 15px; line-height: 22px; font-weight: 700; }
+
+/* Avatar iniziali recensioni (zero volti stock) */
+.pb-av { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--salvia); border: 1.5px solid rgba(200, 138, 30, 0.35); color: var(--bosco); font-weight: 700; font-size: 16px; }
+.voce-testa { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: var(--s2); }
+.voce-chi { display: flex; flex-direction: column; }
+.voce-nome { font-weight: 700; color: var(--ink); font-size: 16px; line-height: 21px; }
+.voce-dove { font-size: 14px; line-height: 19px; color: var(--ink-2); }
+
+/* Citazioni problema & caso studio */
+.pb-quote { padding: var(--s3); background: var(--bianco); border-radius: 12px; border: 1px solid rgba(15, 36, 18, 0.09); border-top: 3px solid var(--oro); }
+.pb-quote-lead { font-style: italic; font-weight: 700; color: var(--bosco); font-size: 20px; line-height: 28px; }
+
+/* Mockup visivo report ValuPro+ 8 pagine */
+.pb-report { padding: var(--s4) var(--s3); background: var(--bianco); border-radius: 14px; border: 1.5px solid rgba(20, 77, 34, 0.18); box-shadow: 0 14px 36px rgba(15, 36, 18, 0.1); display: flex; flex-direction: column; gap: var(--s2); }
+.pb-report-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 2px solid var(--oro); }
+.pb-report-bar { height: 10px; border-radius: 999px; background: var(--salvia); overflow: hidden; }
+.pb-report-bar > i { display: block; height: 100%; background: var(--verde); border-radius: 999px; }
+
+/* Manifest / Bivio su scuro */
+.pb-manifest-kpi { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); margin: 0; padding: 0; }
+@media (min-width: 900px) { .pb-manifest-kpi { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pb-manifest-kpi li { padding: 16px; border-radius: 10px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 236, 148, 0.25); display: flex; align-items: flex-start; gap: 10px; }
+.pb-manifest-kpi strong { display: block; color: var(--bianco); font-size: 19px; line-height: 24px; }
+.pb-manifest-kpi span { display: block; color: rgba(255, 255, 255, 0.82); font-size: 15px; line-height: 20px; }
+
+.pb-bivio { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s3); }
+@media (min-width: 760px) { .pb-bivio { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pb-bivio-card { padding: var(--s3); border-radius: 12px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18); display: flex; flex-direction: column; gap: var(--s2); }
+.pb-bivio-card.pri { background: rgba(255, 255, 255, 0.13); border-color: rgba(255, 236, 148, 0.45); }
+.pb-bivio-card .azioni { margin-top: auto; }
+
+/* Contatti rapidi in chiusura scura */
+.pb-contatti-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: var(--s3); border-top: 1px solid rgba(255, 255, 255, 0.18); font-size: 17px; line-height: 24px; color: rgba(255, 255, 255, 0.9); }
+.pb-contatti-bar strong { color: var(--giallo); }
+
+/* Griglia passi 5/7 + inserti foto */
+.pb-steps { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); margin: 0; padding: 0; }
+@media (min-width: 700px) { .pb-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1040px) { .pb-steps.s3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pb-steps > li { padding: var(--s3); border-radius: 12px; background: var(--bianco); border: 1px solid rgba(15, 36, 18, 0.08); box-shadow: 0 1px 3px rgba(15, 36, 18, 0.05), 0 6px 18px rgba(15, 36, 18, 0.05); display: flex; flex-direction: column; gap: 10px; }
+.sz.b .pb-steps > li { background: var(--avorio); }
+.pb-step-head { display: flex; align-items: center; gap: 10px; }
+.pb-step-num { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: var(--salvia); border: 1.5px solid rgba(200, 138, 30, 0.4); color: var(--oro-scuro); font-weight: 700; font-size: 16px; flex: 0 0 auto; }
+
+/* Checkbox privacy leggibile nei moduli */
+.pb-check { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; line-height: 23px; color: var(--ink-2); cursor: pointer; }
+.pb-check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--verde); flex: 0 0 auto; }
+
+/* Canali diretti pagina Contatti */
+.pb-canale { display: flex; align-items: flex-start; gap: 14px; padding: var(--s3); border-radius: 12px; background: var(--avorio); border: 1px solid rgba(15, 36, 18, 0.1); text-decoration: none; color: var(--ink); transition: border-color .18s ease, transform .15s ease; }
+.pb-canale:hover { border-color: var(--oro); transform: translateY(-2px); }
+.pb-canale-ico { width: 48px; height: 48px; border-radius: 10px; background: var(--bianco); border: 1px solid rgba(200, 138, 30, 0.3); display: inline-flex; align-items: center; justify-content: center; color: var(--oro); flex: 0 0 auto; }

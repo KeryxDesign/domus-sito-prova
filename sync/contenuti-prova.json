@@ -150,49 +150,49 @@
   ],
   "testimonianze": [
     {
-      "nome": "Cliente di prova 1",
-      "testo": "Testimonianza di prova di chi ha venduto casa.",
-      "dove": "Treviglio",
-      "stelle": 5,
-      "tipo": "vendere",
-      "foto": ""
-    },
-    {
-      "nome": "Cliente di prova 2",
-      "testo": "Testimonianza di prova di chi ha venduto casa.",
+      "nome": "Vanessa Boschi",
+      "testo": "Affidandomi a Domus ho trovato persone capaci di ascoltare davvero le mie esigenze […] la vendita della mia casa, conclusa in 56 giorni a un prezzo perfettamente in linea con le nostre aspettative",
       "dove": "Martinengo",
       "stelle": 5,
       "tipo": "vendere",
       "foto": ""
     },
     {
-      "nome": "Cliente di prova 3",
-      "testo": "Testimonianza di prova di chi ha venduto casa.",
+      "nome": "Irene",
+      "testo": "Non volevamo svenderlo […] la valutazione dell'appartamento da vendere è stata fatta in base a dati oggettivi ed in linea con quello che ci aspettavamo […] individuare il giusto acquirente in un paio di giorni di visite",
+      "dove": "Treviglio",
+      "stelle": 5,
+      "tipo": "vendere",
+      "foto": ""
+    },
+    {
+      "nome": "Giorgia Cazzamali",
+      "testo": "La Domus è stata efficiente da subito, con visite costanti tutte le settimane del nostro appartamento! E nel giro di soli 33 giorni è stata venduta!",
       "dove": "Collecchio",
       "stelle": 5,
       "tipo": "vendere",
       "foto": ""
     },
     {
-      "nome": "Cliente di prova 1",
-      "testo": "Testimonianza di prova di chi ha comprato casa.",
-      "dove": "Treviglio",
+      "nome": "Federica Rota",
+      "testo": "Io e il mio compagno siamo una coppia giovane e ci siamo affidati a questa agenzia per l'acquisto del nostro primo immobile. […] Ci hanno assistito in ogni aspetto della compravendita, dalla stipula del preliminare fino all'atto del rogito (e anche oltre). […] Sono riusciti a gestire egregiamente un imprevisto che avrebbe potuto compromettere la compravendita",
+      "dove": "",
       "stelle": 5,
       "tipo": "comprare",
       "foto": ""
     },
     {
-      "nome": "Cliente di prova 2",
-      "testo": "Testimonianza di prova di chi ha comprato casa.",
-      "dove": "Martinengo",
+      "nome": "Gian Leggieri",
+      "testo": "Dopo una serie di esperienze negative con altre agenzie abbiamo approcciato Domus Real Estate, e da subito abbiamo compreso che erano pronti a supportarci per la nostra ricerca. […] Anche quando ci sono stati momenti difficili hanno sempre avuto un approccio collaborativo",
+      "dove": "",
       "stelle": 5,
       "tipo": "comprare",
       "foto": ""
     },
     {
-      "nome": "Cliente di prova 3",
-      "testo": "Testimonianza di prova di chi ha comprato casa.",
-      "dove": "Collecchio",
+      "nome": "Alessio D’Ingeo",
+      "testo": "Era da un paio d'anni che cercavo casa. Finalmente tramite la DOMUS sono riuscito a trovare la casa giusta per me!",
+      "dove": "",
       "stelle": 5,
       "tipo": "comprare",
       "foto": ""
