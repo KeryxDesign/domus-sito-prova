@@ -824,8 +824,16 @@ a:hover { text-decoration-color: var(--ink); }
 .sz.sa { background: var(--salvia); }
 .sz.bo { background: var(--bosco); color: var(--bianco); }
 .sz.no { background: var(--ink); color: var(--bianco); }
-.sz.bo .small, .sz.no .small { color: rgba(255, 255, 255, 0.84); }
+.sz.bo .small, .sz.no .small { color: rgba(255, 255, 255, 0.86); }
 .sz.bo a:not(.btn), .sz.no a:not(.btn) { color: var(--bianco); text-decoration-color: var(--giallo); }
+/* Card e moduli bianchi dentro fasce verde pieno (.sz.bo): massimo contrasto + leggibilita' */
+.sz.bo .card, .sz.bo .modulo, .sz.bo .pb-steps > li { background: var(--bianco); color: var(--ink); border-color: rgba(255, 255, 255, 0.16); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18); }
+.sz.bo .card .small, .sz.bo .modulo .small, .sz.bo .pb-steps > li .small { color: var(--ink-2); }
+.sz.bo .card a:not(.btn), .sz.bo .modulo a:not(.btn), .sz.bo .pb-steps > li a:not(.btn) { color: var(--ink); text-decoration-color: var(--verde); }
+.sz.bo .card .pb-ico, .sz.bo .pb-steps > li .pb-ico { color: var(--oro); }
+.sz.bo .pb-trust li { background: rgba(255, 255, 255, 0.09); border-color: rgba(255, 236, 148, 0.28); }
+.sz.bo .pb-trust strong { color: var(--bianco); }
+.sz.bo .pb-trust span { color: rgba(255, 255, 255, 0.86); }
 
 /* CTA primari Rosso Domus + secondari verdi + stacco su fasce scure */
 .btn { background: var(--rosso); border-color: var(--rosso); color: var(--bianco); border-radius: 4px; transition: background-color .18s ease, border-color .18s ease, transform .15s ease, box-shadow .18s ease; }
@@ -955,7 +963,7 @@ a:hover { text-decoration-color: var(--ink); }
 .pb-steps > li { padding: var(--s3); border-radius: 4px; background: var(--bianco); border: 1px solid rgba(15, 36, 18, 0.10); box-shadow: 0 1px 2px rgba(15, 36, 18, 0.04), 0 6px 16px rgba(15, 36, 18, 0.04); display: flex; flex-direction: column; gap: 10px; }
 .sz.b .pb-steps > li { background: var(--avorio); }
 .pb-step-head { display: flex; align-items: center; gap: 10px; }
-.pb-step-num { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 4px; background: var(--salvia); border: 1.5px solid rgba(200, 138, 30, 0.45); color: var(--oro-scuro); font-weight: 700; font-size: 16px; flex: 0 0 auto; }
+.pb-step-num { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 4px; background: var(--bosco); border: 1px solid var(--bosco); color: var(--giallo); font-weight: 700; font-size: 16px; flex: 0 0 auto; }
 
 /* Checkbox privacy leggibile nei moduli */
 .pb-check { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; line-height: 23px; color: var(--ink-2); cursor: pointer; }
