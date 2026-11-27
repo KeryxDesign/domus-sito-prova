@@ -174,7 +174,7 @@ function paginaImmobile(modello, e, n, tutti, agenti) {
   const desc = `<div class="desc">${[primo ?? '', ...resto].map(p => `<p>${esc(p)}</p>`).join('')}</div>`;
   s = sostituisci(s, /<div class="desc">[\s\S]*?<\/details><\/div>/, desc, 'descrizione');
   // l'agente sta sotto la card grigia del prezzo, con le iniziali e senza foto
-  const agente = `<div class="card im-agente-lato"><div class="im-chi"><span class="im-cerchio" aria-hidden="true">${esc(iniziali(a.nome))}</span><div><p class="h3">${esc(a.nome)}</p><p class="small">${esc(a.ruolo)}</p></div></div><p>Ti richiama per fissare giorno e ora della visita. In visita puoi chiedere tutto, anche quello che nell’annuncio non c’è.</p><div class="azioni">${tel}<a class="btn alt" href="${esc(scrivi)}">Apri la sua pagina</a></div></div>`;
+  const agente = `<div class="card im-agente-lato"><div class="im-chi"><span class="im-cerchio" aria-hidden="true">${esc(iniziali(a.nome))}</span><div><p class="h3">${esc(a.nome)}</p><p class="small">${esc(a.ruolo)}</p></div></div><p>Ti richiama per fissare giorno e orario della visita. Ti fornirà tutti i dettagli della casa e può aiutarti a fare due conti in base alle tue disponibilità.</p><div class="azioni">${tel}<a class="btn alt" href="${esc(scrivi)}">Apri la sua pagina</a></div></div>`;
   s = sostituisci(s, /<div class="pan pannello lato">([\s\S]*?)<\/div>(\n<div class="desc">)/,
     (_, dentro, dopo) => `<div class="pan lato im-colonna"><div class="pannello">${dentro}</div>${agente}</div>${dopo}`, 'colonna del prezzo');
   s = sostituisci(s, /<section class="sz g" data-blocco="2\.5 · agente">[\s\S]*?<\/section>\n?/, '', 'sezione agente');
