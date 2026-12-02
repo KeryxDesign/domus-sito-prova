@@ -188,6 +188,10 @@ function paginaDiAgente(modello, k, a, ns) {
   s = sostituisci(s, /<title>[^<]*<\/title>/, `<title>${esc(k === '_predefinito' ? 'Scrivi all’agenzia' : a.nome)} · Domus Real Estate</title>`, 'title della 2-09');
   s = sostituisci(s, /<div class="im-iniziali" aria-hidden="true">[^<]*<\/div><div class="st"><h1>[^<]*<\/h1><p class="lead">[^<]*<\/p>/,
     `<div class="im-iniziali" aria-hidden="true">${esc(iniziali(a.nome))}</div><div class="st"><h1>${esc(a.nome)}</h1><p class="lead">${esc(a.ruolo)}</p>`, 'testata della 2-09');
+  if (Array.isArray(a.bio) && a.bio.length) {
+    const bioHtml = `<div class="txt">${a.bio.map(p => `<p>${esc(p)}</p>`).join('')}</div>`;
+    s = sostituisci(s, /<div class="txt">[\s\S]*?<\/div>/, bioHtml, 'biografia della 2-09');
+  }
   s = ns.length ? sostituisci(s, griglia, `<div class="grid c3">${imports(ns)}</div>`, 'case della 2-09')
     : sostituisci(s, /<section class="sz g" data-blocco="2\.9 · 6">[\s\S]*?<\/section>\n?/, '', 'case della 2-09');
   const email = a.email || 'info@domusrealestate.it';
@@ -261,10 +265,15 @@ function testimonianze(lista) {
   const f216 = '2-16-testimonianze.dc.html';
   if (existsSync(join(USCITA, f216))) {
     let s = leggi(f216);
-    for (const [blocco, voci] of [['2\\.16 · 3"', v], ['2\\.16 · 3-bis"', c]]) {
-      if (!voci.length) continue;
-      s = sostituisci(s, new RegExp(`(data-blocco="${blocco}[\\s\\S]*?<div class="grid c3">)[\\s\\S]*?(\\s*</div>)`),
-        (_, a, b) => `${a}\n      ${voci.map(cardTestimonianza).join('\n      ')}${b}`, `testimonianze della 2-16 (${blocco})`);
+    if (s.includes('data-blocco="2.16 · 3-bis"')) {
+      for (const [blocco, voci] of [['2\\.16 · 3"', v], ['2\\.16 · 3-bis"', c]]) {
+        if (!voci.length) continue;
+        s = sostituisci(s, new RegExp(`(data-blocco="${blocco}[\\s\\S]*?<div class="grid c3">)[\\s\\S]*?(\\s*</div>)`),
+          (_, a, b) => `${a}\n      ${voci.map(cardTestimonianza).join('\n      ')}${b}`, `testimonianze della 2-16 (${blocco})`);
+      }
+    } else if (lista.length) {
+      s = sostituisci(s, /(data-blocco="2\.16 · 3"[\s\S]*?<div class="grid c3">)[\s\S]*?(\s*<\/div>)/,
+        (_, a, b) => `${a}\n      ${lista.map(cardTestimonianza).join('\n      ')}${b}`, 'testimonianze della 2-16');
     }
     scrivi(f216, s);
   }

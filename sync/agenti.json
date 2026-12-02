@@ -1,7 +1,65 @@
 {
-  "_nota": "Profilo pubblico degli agenti, compilato a mano (dubbio B della mappa campi: da onOffice si legge solo l'id dell'agente). Chiave = id utente onOffice. Le voci 'finto-' servono ai dati di prova. Dati di lavoro, mai numeri o mail personali. Ogni voce ha la sua pagina agente-<chiave>.dc.html (la voce _predefinito: agente-domus.dc.html).",
-  "_predefinito": { "nome": "Domus Real Estate", "ruolo": "Agenzia", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
-  "finto-1": { "nome": "Marco Ferrari", "ruolo": "Responsabile della sede di Treviglio", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
-  "finto-2": { "nome": "Agente di prova Martinengo", "ruolo": "Agente della sede di Martinengo", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
-  "finto-3": { "nome": "Agente di prova Collecchio", "ruolo": "Agente della sede di Collecchio", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" }
+  "_nota": "Profilo pubblico degli agenti, compilato a mano (dubbio B della mappa campi: da onOffice si legge solo l'id dell'agente). Chiave = id utente onOffice o slug pubblico. Ogni voce genera la pagina agente-<chiave>.dc.html (la voce _predefinito: agente-domus.dc.html).",
+  "_predefinito": {
+    "nome": "Domus Real Estate",
+    "ruolo": "Agenzia · Treviglio, Martinengo, Collecchio",
+    "foto": "",
+    "whatsapp": "393517062449",
+    "email": "info@domusrealestate.it",
+    "bio": [
+      "Siamo Domus Real Estate, Specialisti nel Vendere Case nelle province di Bergamo e Parma.",
+      "In ogni sede trovi un agente immobiliare referente che ti accompagna dal primo sopralluogo fino al rogito con il Metodo CasaVenduta®."
+    ]
+  },
+  "alessandro-sani": {
+    "nome": "Alessandro Sani",
+    "ruolo": "Agente per le zone di Collecchio e limitrofi",
+    "foto": "",
+    "whatsapp": "393517062449",
+    "email": "info@domusrealestate.it",
+    "bio": [
+      "La mia passione è nata prima ancora di diventare una professione perché le case mi hanno sempre affascinato.",
+      "Da bambino amavo osservare le nuove costruzioni, fermarmi a guardarle, immaginare come sarebbero diventate e quali storie avrebbero custodito. Quella curiosità, con il tempo, si è trasformata nel mio lavoro che ancora oggi vivo con la stessa attenzione.",
+      "Sono Alessandro Sani, agente immobiliare DOMUS Real Estate, e opero su Parma e provincia.",
+      "Nel corso degli anni, il lavoro e le relazioni costruite nel settore mi hanno portato a seguire compravendite anche al di fuori del mio territorio, dalle principali città metropolitane fino alla Sardegna. Esperienze diverse sì, ma con una convinzione: ogni immobile merita una strategia così come ogni cliente merita attenzione.",
+      "Quando una persona mi affida la propria casa, so di ricevere qualcosa che va ben oltre un incarico.",
+      "Per questo parto dall’ascoltare, per poi arrivare a una strategia chiara, concreta e condivisa.",
+      "Non credo nelle promesse facili.",
+      "Credo nella preparazione, nella trasparenza e nella capacità di affrontare anche ciò che non è semplice, trovando le soluzioni più appropriate.",
+      "È anche per questo che ho scelto DOMUS Real Estate: un modello in cui l’esperienza e la sensibilità dell’agente incontrano un metodo strutturato per accompagnare il cliente con precisione in ogni fase della compravendita.",
+      "Il mio obiettivo non è solo vendere una casa.",
+      "È fare in modo che, alla fine del percorso, il cliente possa guardarsi indietro e pensare di aver fatto la scelta giusta, con la persona giusta al proprio fianco.",
+      "Una compravendita immobiliare può essere una questione di valore, strategia e risultati ma alla base di tutto rimane una cosa: la fiducia."
+    ]
+  },
+  "nicola-di-giovanni": {
+    "nome": "Nicola Di Giovanni",
+    "ruolo": "Agente per le zone di Treviglio e limitrofi",
+    "foto": "",
+    "whatsapp": "393517062449",
+    "email": "info@domusrealestate.it",
+    "bio": [
+      "Sono Nicola Di Giovanni, agente immobiliare DOMUS Real Estate per Treviglio e limitrofi.",
+      "Provengo da una famiglia che da sempre si è occupata di edilizia perciò in questo lavoro ci sono nato e cresciuto.",
+      "Per anni guardandomi attorno mi rendevo conto che le persone che stavano per compiere il passo più importante della loro vita, quello di acquistare o cambiare casa, non venivano trattate con il giusto metodo.",
+      "Quelle persone avevano bisogno di essere prese per mano e accompagnate verso quel meraviglioso ma complicato cammino che li avrebbe portati a realizzare i loro sogni e gettare le fondamenta sulla quale costruire la loro vita.",
+      "Ho studiato, applicato e lavorato duramente per crescere come professionista e costruire dei sistemi di lavoro concentrati sui bisogni delle persone prima che sui mattoni ed il cemento."
+    ]
+  },
+  "marco-pipita": {
+    "nome": "Marco Pipita",
+    "ruolo": "Agente per le zone di Martinengo e limitrofi",
+    "foto": "",
+    "whatsapp": "393517062449",
+    "email": "info@domusrealestate.it",
+    "bio": [
+      "Sono Marco Pipita e lavoro con DOMUS Real Estate da diverso tempo ormai seguendo la sede di Martinengo e limitrofi.",
+      "Nel tempo libero amo fare sport, in particolare l'arrampicata, una disciplina che mi tiene sempre attivo e concentrato.",
+      "Mi considero una persona empatica e altruista: mi piace davvero molto stare a contatto con le persone e poterle aiutare.",
+      "Per me il rapporto umano viene prima di tutto e in questo lavoro il mio obiettivo principale è proprio questo: costruire un legame sincero basato sulla fiducia reciproca."
+    ]
+  },
+  "finto-1": { "nome": "Nicola Di Giovanni", "ruolo": "Agente per le zone di Treviglio e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
+  "finto-2": { "nome": "Marco Pipita", "ruolo": "Agente per le zone di Martinengo e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
+  "finto-3": { "nome": "Alessandro Sani", "ruolo": "Agente per le zone di Collecchio e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" }
 }
