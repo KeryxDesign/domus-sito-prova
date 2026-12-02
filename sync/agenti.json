@@ -1,6 +1,7 @@
 {
-  "_nota": "Profilo pubblico degli agenti, compilato a mano (dubbio B della mappa campi: da onOffice si legge solo l'id dell'agente). Chiave = id utente onOffice o slug pubblico. Ogni voce genera la pagina agente-<chiave>.dc.html (la voce _predefinito: agente-domus.dc.html).",
+  "_nota": "Profilo pubblico degli agenti. Chiave = id utente onOffice (relazione officer). Il campo 'slug' decide il nome file pubblico agente-<slug>.dc.html.",
   "_predefinito": {
+    "slug": "domus",
     "nome": "Domus Real Estate",
     "ruolo": "Agenzia · Treviglio, Martinengo, Collecchio",
     "foto": "",
@@ -11,7 +12,8 @@
       "In ogni sede trovi un agente immobiliare referente che ti accompagna dal primo sopralluogo fino al rogito con il Metodo CasaVenduta®."
     ]
   },
-  "alessandro-sani": {
+  "35": {
+    "slug": "alessandro-sani",
     "nome": "Alessandro Sani",
     "ruolo": "Agente per le zone di Collecchio e limitrofi",
     "foto": "",
@@ -32,7 +34,8 @@
       "Una compravendita immobiliare può essere una questione di valore, strategia e risultati ma alla base di tutto rimane una cosa: la fiducia."
     ]
   },
-  "nicola-di-giovanni": {
+  "33": {
+    "slug": "nicola-di-giovanni",
     "nome": "Nicola Di Giovanni",
     "ruolo": "Agente per le zone di Treviglio e limitrofi",
     "foto": "",
@@ -46,7 +49,8 @@
       "Ho studiato, applicato e lavorato duramente per crescere come professionista e costruire dei sistemi di lavoro concentrati sui bisogni delle persone prima che sui mattoni ed il cemento."
     ]
   },
-  "marco-pipita": {
+  "43": {
+    "slug": "marco-pipita",
     "nome": "Marco Pipita",
     "ruolo": "Agente per le zone di Martinengo e limitrofi",
     "foto": "",
@@ -59,7 +63,7 @@
       "Per me il rapporto umano viene prima di tutto e in questo lavoro il mio obiettivo principale è proprio questo: costruire un legame sincero basato sulla fiducia reciproca."
     ]
   },
-  "finto-1": { "nome": "Nicola Di Giovanni", "ruolo": "Agente per le zone di Treviglio e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
-  "finto-2": { "nome": "Marco Pipita", "ruolo": "Agente per le zone di Martinengo e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
-  "finto-3": { "nome": "Alessandro Sani", "ruolo": "Agente per le zone di Collecchio e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" }
+  "finto-1": { "slug": "finto-1", "nome": "Nicola Di Giovanni", "ruolo": "Agente per le zone di Treviglio e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
+  "finto-2": { "slug": "finto-2", "nome": "Marco Pipita", "ruolo": "Agente per le zone di Martinengo e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" },
+  "finto-3": { "slug": "finto-3", "nome": "Alessandro Sani", "ruolo": "Agente per le zone di Collecchio e limitrofi", "foto": "", "whatsapp": "393517062449", "email": "info@domusrealestate.it" }
 }

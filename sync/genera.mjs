@@ -98,7 +98,8 @@ async function daOnOffice(cred) {
       id: String(r.id), titolo, comune: e.ort, prezzo: e.kaufpreis,
       tipologia, codice: e.objektnr_extern, superficie: e.wohnflaeche,
       locali: e.anzahl_zimmer, bagni: e.anzahl_badezimmer, classe: e.energyClass, piano: e.etage,
-      descrizione: e.objektbeschreibung, agente: agPer[String(r.id)] ?? null, foto: fotoPer[String(r.id)] ?? []
+      descrizione: e.objektbeschreibung, agente: agPer[String(r.id)] ?? null, foto: fotoPer[String(r.id)] ?? [],
+      nuovo: /neubau|hausbau/i.test(`${e.objekttyp ?? ''} ${e.objektart ?? ''}`)
     };
   });
 }
@@ -107,7 +108,11 @@ async function daOnOffice(cred) {
 function profilo(agenti, id) { return agenti[id] ?? agenti._predefinito; }
 // Ogni profilo di agenti.json ha la sua pagina dal modello 2-09; chi non è in agenti.json va sulla pagina di Domus.
 const chiaveAgente = (agenti, id) => agenti[id] ? String(id) : '_predefinito';
-const paginaAgente = k => k === '_predefinito' ? 'agente-domus.dc.html' : `agente-${k.replace(/[^a-zA-Z0-9-]/g, '')}.dc.html`;
+const paginaAgente = (k, agenti) => {
+  if (k === '_predefinito') return 'agente-domus.dc.html';
+  const slug = (agenti?.[k]?.slug || k).replace(/[^a-zA-Z0-9-]/g, '');
+  return `agente-${slug}.dc.html`;
+};
 const numeroLeggibile = n => String(n).replace(/^39/, '').replace(/^(\d{3})(\d{3})(\d+)$/, '$1 $2 $3');
 
 function datiCard(e, agenti, sedi) {
@@ -147,7 +152,7 @@ function paginaImmobile(modello, e, n, tutti, agenti) {
   const wa = a.whatsapp ? `https://wa.me/${esc(a.whatsapp)}` : '2-11-contatti.dc.html';
   const tel = a.whatsapp ? `<a class="btn alt" href="tel:+${esc(a.whatsapp)}">Chiama</a>` : '';
   // il pulsante dell'agente apre la sua pagina con il modulo già pronto per questa casa (modulo-agente.js)
-  const scrivi = `${paginaAgente(chiaveAgente(agenti, e.agente))}?${new URLSearchParams({ casa: titolo, ...(e.codice ? { rif: e.codice } : {}) })}#scrivi`;
+  const scrivi = `${paginaAgente(chiaveAgente(agenti, e.agente), agenti)}?${new URLSearchParams({ casa: titolo, ...(e.codice ? { rif: e.codice } : {}) })}#scrivi`;
   const mail = `mailto:${esc(a.email || 'info@domusrealestate.it')}?subject=${encodeURIComponent(e.titolo + (e.codice ? ` (rif. ${e.codice})` : ''))}`;
   // case simili: stessa sede o tipologia, poi le più vicine di prezzo
   const simili = tutti.map((x, i) => ({ x, n: i + 1 })).filter(o => o.n !== n)
@@ -340,7 +345,7 @@ async function main() {
   const modelloAgente = leggi('2-09-agente.dc.html');
   for (const k of Object.keys(agenti).filter(k => !k.startsWith('_') || k === '_predefinito')) {
     const ns = elenco.map((e, i) => chiaveAgente(agenti, e.agente) === k ? i + 1 : 0).filter(Boolean);
-    scrivi(paginaAgente(k), paginaDiAgente(modelloAgente, k, agenti[k], ns));
+    scrivi(paginaAgente(k, agenti), paginaDiAgente(modelloAgente, k, agenti[k], ns));
   }
 
   const tuttiN = elenco.map((_, i) => i + 1);
@@ -365,8 +370,14 @@ async function main() {
     conteggioSedi[sede] = ns.length;
     scrivi(f, sostituisci(leggi(f), griglia, `<div class="grid c3">${imports(ns)}</div>`, `griglia di ${f}`));
   }
+  const f221 = '2-21-cantieri-aperti.dc.html';
+  if (existsSync(join(USCITA, f221))) {
+    const nsNuovi = elenco.map((e, i) => e.nuovo ? i + 1 : 0).filter(Boolean);
+    const nsCantieri = nsNuovi.length ? nsNuovi : tuttiN.slice(0, 3);
+    scrivi(f221, sostituisci(leggi(f221), griglia, `<div class="grid c3">${imports(nsCantieri)}</div>`, `griglia di ${f221}`));
+  }
   await contenutiWordPress(args.includes('--contenuti-prova'));
-  for (const js of ['testi-luana.js', 'galleria-immobile.js', 'modulo-agente.js', 'alterna-sfondi.js', 'struttura.css', 'gruppo-immobili.css']) versioneScript(js);
+  for (const js of ['testi-luana.js', 'galleria-immobile.js', 'modulo-agente.js', 'invia-modulo.js', 'alterna-sfondi.js', 'struttura.css', 'gruppo-immobili.css']) versioneScript(js);
   console.log(`Pagine immobile: ${elenco.length}. Per sede: ${Object.entries(conteggioSedi).map(([k, v]) => `${k} ${v}`).join(', ')}. Senza agente in agenti.json: ${elenco.filter(e => !agenti[e.agente]).length}`);
 }
 

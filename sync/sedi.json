@@ -1,6 +1,19 @@
 {
-  "_nota": "Comune → sede. Regola provvisoria finché non si decide da dove viene la sede (mappa campi, sezione 1). Comuni non elencati: solo nella lista generale.",
-  "Treviglio": "treviglio", "Rivolta d'Adda": "treviglio", "Caravaggio": "treviglio",
-  "Martinengo": "martinengo", "Romano di Lombardia": "martinengo",
-  "Collecchio": "collecchio", "Noceto": "collecchio"
+  "_nota": "Comune -> sede (aggiornato sui 15 comuni reali pubblicati in onOffice). Comuni fuori area restano comunque nella lista generale 2-04.",
+  "Treviglio": "treviglio",
+  "Rivolta d'Adda": "treviglio",
+  "Caravaggio": "treviglio",
+  "Calvenzano": "treviglio",
+  "Misano di Gera d'Adda": "treviglio",
+  "Fornovo San Giovanni": "treviglio",
+  "Martinengo": "martinengo",
+  "Romano di Lombardia": "martinengo",
+  "Ghisalba": "martinengo",
+  "Curno": "martinengo",
+  "Palazzolo Sull'Oglio": "martinengo",
+  "Casazza": "martinengo",
+  "Collecchio": "collecchio",
+  "Noceto": "collecchio",
+  "Parma": "collecchio",
+  "Calestano": "collecchio"
 }
