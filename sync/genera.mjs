@@ -29,7 +29,7 @@ const LISTE_DA_VERIFICARE = ['energyClass', 'objekttyp', 'objektart', 'heizungsa
 // ---------- utilità ----------
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const num = v => { const n = parseFloat(v); return Number.isFinite(n) ? n : null; };
-const euro = v => num(v) ? String(Math.round(num(v))).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' euro' : 'Prezzo su richiesta';
+const euro = v => num(v) ? String(Math.round(num(v))).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' euro' : 'Su richiesta';
 const mq = v => num(v) ? `${Math.round(num(v))} mq` : '';
 // 0 in onOffice vuol dire campo non compilato: lo trattiamo come vuoto e la riga non si mostra
 const pos = v => num(v) > 0 ? num(v) : null;

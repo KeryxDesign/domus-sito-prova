@@ -1059,3 +1059,13 @@ strong, b { font-weight: 600; }
 .acc { margin-left: 0; margin-right: auto; text-align: left; }
 .acc > summary,
 .acc > div { text-align: left; }
+
+/* Fix QA LORI CONTROLLO (2026-12-02): anti-overflow mobile, footer ancorato, widget separati, card immobili pulite, aria sopra .pb-steps */
+html, body { max-width: 100%; overflow-x: clip; }
+.pg { min-height: 100vh; display: flex; flex-direction: column; }
+.pg > main { flex: 1 0 auto; }
+body:has(#testi-luana) .fl-a11y { bottom: 64px; }
+body:has(#testi-luana) .fl-pannello { bottom: 120px; }
+a.card.im-scheda :is(h2, h3, .h3) { text-decoration: none; }
+a.card.im-scheda:hover :is(h2, h3, .h3) { text-decoration: underline; text-decoration-color: var(--rosso); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.st > .lead + .pb-steps, .st > p + .pb-steps, .st > h2 + .pb-steps { margin-top: var(--s4); }
