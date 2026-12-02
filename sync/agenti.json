@@ -16,7 +16,7 @@
     "slug": "alessandro-sani",
     "nome": "Alessandro Sani",
     "ruolo": "Agente per le zone di Collecchio e limitrofi",
-    "foto": "",
+    "foto": "./img/agente-alessandro-sani.jpg",
     "whatsapp": "393517062449",
     "email": "info@domusrealestate.it",
     "bio": [
@@ -38,7 +38,7 @@
     "slug": "nicola-di-giovanni",
     "nome": "Nicola Di Giovanni",
     "ruolo": "Agente per le zone di Treviglio e limitrofi",
-    "foto": "",
+    "foto": "./img/agente-nicola-di-giovanni.jpg",
     "whatsapp": "393517062449",
     "email": "info@domusrealestate.it",
     "bio": [
@@ -53,7 +53,7 @@
     "slug": "marco-pipita",
     "nome": "Marco Pipita",
     "ruolo": "Agente per le zone di Martinengo e limitrofi",
-    "foto": "",
+    "foto": "./img/agente-marco-pipita.jpg",
     "whatsapp": "393517062449",
     "email": "info@domusrealestate.it",
     "bio": [

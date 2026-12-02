@@ -192,7 +192,11 @@ function paginaDiAgente(modello, k, a, ns) {
   let s = modello;
   s = sostituisci(s, /<title>[^<]*<\/title>/, `<title>${esc(k === '_predefinito' ? 'Scrivi all’agenzia' : a.nome)} · Domus Real Estate</title>`, 'title della 2-09');
   s = sostituisci(s, /<div class="im-iniziali" aria-hidden="true">[^<]*<\/div><div class="st"><h1>[^<]*<\/h1><p class="lead">[^<]*<\/p>/,
-    `<div class="im-iniziali" aria-hidden="true">${esc(iniziali(a.nome))}</div><div class="st"><h1>${esc(a.nome)}</h1><p class="lead">${esc(a.ruolo)}</p>`, 'testata della 2-09');
+    `${a.foto ? '' : `<div class="im-iniziali" aria-hidden="true">${esc(iniziali(a.nome))}</div>`}<div class="st"><h1>${esc(a.nome)}</h1><p class="lead">${esc(a.ruolo)}</p>`, 'testata della 2-09');
+  if (a.foto) {
+    s = sostituisci(s, /<figure class="pb-foto r43">[\s\S]*?<\/figure>/,
+      `<figure class="pb-foto r43 ritratto"><img src="${esc(a.foto)}" alt="${esc(a.nome)} · Domus Real Estate" loading="eager"></figure>`, 'foto della 2-09');
+  }
   if (Array.isArray(a.bio) && a.bio.length) {
     const bioHtml = `<div class="txt">${a.bio.map(p => p.trim().startsWith('<p') ? p : `<p>${p}</p>`).join('')}</div>`;
     s = sostituisci(s, /<div class="txt">[\s\S]*?<\/div>/, bioHtml, 'biografia della 2-09');
