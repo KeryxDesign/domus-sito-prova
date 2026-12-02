@@ -1008,3 +1008,10 @@ strong, b { font-weight: 600; }
 .pb-canale { display: flex; align-items: flex-start; gap: 14px; padding: var(--s3); border-radius: 4px; background: var(--avorio); border: 1px solid rgba(15, 36, 18, 0.12); text-decoration: none; color: var(--ink); transition: border-color .18s ease, transform .15s ease; }
 .pb-canale:hover { border-color: var(--oro); transform: translateY(-2px); }
 .pb-canale-ico { width: 46px; height: 46px; border-radius: 4px; background: var(--bianco); border: 1px solid rgba(200, 138, 30, 0.35); display: inline-flex; align-items: center; justify-content: center; color: var(--oro); flex: 0 0 auto; }
+
+/* Biografia agente (2.9): titolo "Chi sono" e corpo allineati a bandiera a sinistra */
+.sz[data-blocco="2.9 · 4 5"] > .wrap.st > h2,
+.sz[data-blocco="2.9 · 4 5"] > .wrap.st > .pb-eyebrow { text-align: left; margin-left: 0; margin-right: 0; }
+.sz[data-blocco="2.9 · 4 5"] .txt { max-width: 44rem; }
+.sz[data-blocco="2.9 · 4 5"] .txt > p + p { margin-top: 18px; }
+.sz[data-blocco="2.9 · 4 5"] .txt > .pb-pull { margin-top: 26px; margin-bottom: 10px; }

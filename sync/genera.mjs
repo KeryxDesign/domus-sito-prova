@@ -194,7 +194,7 @@ function paginaDiAgente(modello, k, a, ns) {
   s = sostituisci(s, /<div class="im-iniziali" aria-hidden="true">[^<]*<\/div><div class="st"><h1>[^<]*<\/h1><p class="lead">[^<]*<\/p>/,
     `<div class="im-iniziali" aria-hidden="true">${esc(iniziali(a.nome))}</div><div class="st"><h1>${esc(a.nome)}</h1><p class="lead">${esc(a.ruolo)}</p>`, 'testata della 2-09');
   if (Array.isArray(a.bio) && a.bio.length) {
-    const bioHtml = `<div class="txt">${a.bio.map(p => `<p>${esc(p)}</p>`).join('')}</div>`;
+    const bioHtml = `<div class="txt">${a.bio.map(p => p.trim().startsWith('<p') ? p : `<p>${p}</p>`).join('')}</div>`;
     s = sostituisci(s, /<div class="txt">[\s\S]*?<\/div>/, bioHtml, 'biografia della 2-09');
   }
   s = ns.length ? sostituisci(s, griglia, `<div class="grid c3">${imports(ns)}</div>`, 'case della 2-09')
