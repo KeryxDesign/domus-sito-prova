@@ -1015,3 +1015,47 @@ strong, b { font-weight: 600; }
 .sz[data-blocco="2.9 · 4 5"] .txt { max-width: 44rem; }
 .sz[data-blocco="2.9 · 4 5"] .txt > p + p { margin-top: 18px; }
 .sz[data-blocco="2.9 · 4 5"] .txt > .pb-pull { margin-top: 26px; margin-bottom: 10px; }
+
+/* Allineamento editoriale europeo a bandiera a sinistra (DS Prova B — LORI 2026-12-02)
+   Sovrascrive le vecchie forzature centrate del 01/10/2026.
+   Eccezioni intenzionalmente centrate: Trustbar Home (.pb-trust), testo interno .btn, badge/icone quadrate. */
+.sz > .wrap.st > h2,
+.sz > .wrap > .gruppo > h2,
+.sz > .wrap.st > .pb-eyebrow,
+.sz > .wrap > .gruppo > .pb-eyebrow { text-align: left; margin-left: 0; margin-right: 0; }
+.sz > .wrap.st > h2 + p,
+.sz > .wrap.st > h2 + .lead,
+.sz > .wrap.st > h2 + .txt { text-align: left; margin-left: 0; margin-right: 0; max-width: 40em; text-wrap: pretty; }
+.sz > .wrap.st > .prova,
+.invito > .st > .prova { margin-left: 0; margin-right: 0; }
+
+/* Colonne .duo e blocchi con .modulo: asse sinistro continuo */
+.duo > .st:first-child,
+.invito > .st { text-align: left; }
+.duo > .st:first-child > :is(h2, p, .lead, .small),
+.invito > .st > :is(h2, p, .lead) { margin-left: 0; margin-right: 0; max-width: 38em; text-wrap: pretty; }
+.duo:has(> .modulo),
+.duo.pila:has(> .modulo) { justify-items: start; text-align: left; }
+.duo:has(> .modulo) .modulo { align-items: stretch; text-align: left; }
+.duo:has(> .modulo) .modulo .btn { align-self: flex-start; }
+.duo:has(> .modulo) .modulo .small,
+.duo:has(> .modulo) .modulo p { margin-left: 0; margin-right: 0; }
+
+/* Fasce invito/CTA: a sinistra su mobile; su desktop .invito.riga mette testo a sinistra e bottoni a destra */
+.invito,
+.invito.riga { flex-direction: column; align-items: flex-start; text-align: left; gap: var(--s3); }
+.invito .azioni { justify-content: flex-start; }
+@media (min-width: 900px) {
+  .invito.riga { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--s5); }
+  .invito.riga .azioni { margin-top: 0; flex: 0 0 auto; justify-content: flex-end; }
+}
+
+/* Recensioni (.voce): stelle, citazione e firma allineati sullo stesso asse sinistro (avatar + nome/luogo) */
+.voce > .stelle { align-self: flex-start; text-align: left; }
+.voce > .voce-testa { flex-direction: row; justify-content: flex-start; }
+.voce > .voce-testa .voce-chi { text-align: left; align-items: flex-start; }
+
+/* FAQ (.acc): domande e risposte sempre a bandiera a sinistra */
+.acc { margin-left: 0; margin-right: auto; text-align: left; }
+.acc > summary,
+.acc > div { text-align: left; }
