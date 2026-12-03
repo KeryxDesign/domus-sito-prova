@@ -1,0 +1,25 @@
+# Redirect 301 dal vecchio sito onOffice CMS (domusrealestate.it/*.xhtml) al nuovo sito Domus Real Estate
+# Da includere nel file .htaccess della radice al momento del go-live su domusrealestate.it.
+
+RewriteEngine On
+
+# Home
+RewriteRule ^(it/)?(startseite|home)\.xhtml$ / [R=301,L,NC]
+
+# Vendere casa
+RewriteRule ^(it/)?(vendi-casa-in-120-giorni|vendite)\.xhtml$ /2-02-vendere-casa.dc.html [R=301,L,NC]
+
+# Immobili e cantieri
+RewriteRule ^(it/)?(immobili|cards)\.xhtml$ /2-04-immobili-in-vendita.dc.html [R=301,L,NC]
+RewriteRule ^(it/)?cantieri\.xhtml$ /2-21-cantieri-aperti.dc.html [R=301,L,NC]
+
+# Agenzia, contatti, risorse, blog, privacy
+RewriteRule ^(it/)?chi-non-siamo\.xhtml$ /2-06-chi-siamo.dc.html [R=301,L,NC]
+RewriteRule ^(it/)?lavora-con-noi\.xhtml$ /2-10-lavora-con-noi.dc.html [R=301,L,NC]
+RewriteRule ^(it/)?contatti(-footer)?\.xhtml$ /2-11-contatti.dc.html [R=301,L,NC]
+RewriteRule ^(it/)?risorse-gratuite\.xhtml$ /2-17-risorse-gratuite.dc.html [R=301,L,NC]
+RewriteRule ^(it/)?news-details\.xhtml$ /2-12-approfondimenti.dc.html [R=301,L,NC]
+RewriteRule ^(it/)?(privacy-policy|datenschutz|imprint)\.xhtml$ /2-19-privacy-e-cookie.dc.html [R=301,L,NC]
+
+# Fallback per vecchie schede immobile .xhtml non piu esistenti -> lista immobili
+RewriteRule ^.*\.xhtml$ /2-04-immobili-in-vendita.dc.html [R=301,L,NC]
