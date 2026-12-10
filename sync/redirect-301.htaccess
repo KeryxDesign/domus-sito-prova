@@ -23,3 +23,6 @@ RewriteRule ^(it/)?(privacy-policy|datenschutz|imprint)\.xhtml$ /2-19-privacy-e-
 
 # Fallback per vecchie schede immobile .xhtml non piu esistenti -> lista immobili
 RewriteRule ^.*\.xhtml$ /2-04-immobili-in-vendita.dc.html [R=301,L,NC]
+
+# Pagina 404 di recupero (immobili venduti o URL non trovati)
+ErrorDocument 404 /404.html
